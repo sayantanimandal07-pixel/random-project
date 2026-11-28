@@ -209,6 +209,7 @@ def edit_task(tasks):
 
             if new_category:
                 task["category"] = new_category
+                
 
             # Priority
             change_priority = input(
