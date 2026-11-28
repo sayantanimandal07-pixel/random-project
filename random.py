@@ -29,7 +29,6 @@ def get_next_id(tasks):
 def choose_priority():
 
     while True:
-
         print("\nPriority")
         print("1. 🔴 High")
         print("2. 🟡 Medium")
