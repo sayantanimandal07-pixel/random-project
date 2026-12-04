@@ -22,8 +22,7 @@ def get_next_id(tasks):
     """Generate the next task ID."""
 
     if not tasks:
-        return 1
-
+        return 
     return max(task["id"] for task in tasks) + 1
 
 def choose_priority():
@@ -110,8 +109,6 @@ def display_task(task):
     print(f"Status   : {get_status(task)}")
 
     print("-" * 50)
-
-
 def view_tasks(tasks):
 
     if not tasks:
