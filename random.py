@@ -11,6 +11,7 @@ def load_tasks():
 
     except (json.JSONDecodeError, FileNotFoundError):
         return []
+        
 
 def save_tasks(tasks):
     """Save tasks to JSON file."""
